@@ -1,0 +1,10 @@
+C:\Users\Samu\Desktop\DTO\src\main\java\com\ejemplo\usuarios\exception\GlobalExceptionHandler.java
+C:\Users\Samu\Desktop\DTO\src\main\java\com\ejemplo\usuarios\entity\Usuario.java
+C:\Users\Samu\Desktop\DTO\src\main\java\com\ejemplo\usuarios\exception\DuplicateResourceException.java
+C:\Users\Samu\Desktop\DTO\src\main\java\com\ejemplo\usuarios\repository\UsuarioRepository.java
+C:\Users\Samu\Desktop\DTO\src\main\java\com\ejemplo\usuarios\service\UsuarioService.java
+C:\Users\Samu\Desktop\DTO\src\main\java\com\ejemplo\usuarios\UsuariosApplication.java
+C:\Users\Samu\Desktop\DTO\src\main\java\com\ejemplo\usuarios\dto\UsuarioRequestDTO.java
+C:\Users\Samu\Desktop\DTO\src\main\java\com\ejemplo\usuarios\controller\UsuarioController.java
+C:\Users\Samu\Desktop\DTO\src\main\java\com\ejemplo\usuarios\exception\ResourceNotFoundException.java
+C:\Users\Samu\Desktop\DTO\src\main\java\com\ejemplo\usuarios\dto\UsuarioResponseDTO.java
